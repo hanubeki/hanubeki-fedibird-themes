@@ -1,5 +1,5 @@
 [data-color-scheme=light] {
-    --base-color-bg: #FDFCFF;  /* 99 */
+    --base-color-bg: rgb(from var(--base-color-bg-desktop) calc(r / 5 + 204) calc(g / 5 + 204) calc(b / 5 + 204));
     --base-color-bg-desktop: #EAF1FF; /* 95 */
     --base-color-fg: #141C26; /* 10 */
 
@@ -8,8 +8,8 @@
 }
 
 [data-color-scheme=dark] {
-    --base-color-bg: #3F4753; /* 20 */
-    --base-color-bg-desktop: #29313C; /* 30 */
+    --base-color-bg: #29313C; /* 20 */
+    --base-color-bg-desktop: #141C26; /* 10 */
     --base-color-fg: #DBE3F1; /* 90 */
 
     --base-color-fg-accent: #A0C9FF; /* A80 */

@@ -1,5 +1,5 @@
 [data-color-scheme=light] {
-    --base-color-bg: #FFFBFF;  /* 99 */
+    --base-color-bg: rgb(from var(--base-color-bg-desktop) calc(r / 5 + 204) calc(g / 5 + 204) calc(b / 5 + 204));
     --base-color-bg-desktop: #FFEEDC; /* 95 */
     --base-color-fg: #241A0A; /* 10 */
 
@@ -9,7 +9,7 @@
 
 [data-color-scheme=dark] {
     --base-color-bg: #3B2E1D; /* 20 */
-    --base-color-bg-desktop: #534432; /* 30 */
+    --base-color-bg-desktop: #241A0A; /*120 */
     --base-color-fg: #F5DFC6; /* 90 */
 
     --base-color-fg-accent: #A0C9FF; /* A80 */
