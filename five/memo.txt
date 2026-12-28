@@ -1,0 +1,9 @@
+/*
+https://material-foundation.github.io/material-theme-builder/
+
+variant	BG T12	Accent T40
+blue	255	255
+pink	345	285
+mint	195	225
+fruits	75	255
+*/

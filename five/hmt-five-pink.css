@@ -1,0 +1,17 @@
+[data-color-scheme=light] {
+    --base-color-bg: #FFFBFF;  /* 99 */
+    --base-color-bg-desktop: #FFECF4; /* 95 */
+    --base-color-fg: #251720; /* 10 */
+
+    --base-color-fg-accent: #565899; /* A40 */
+    --base-color-bg-accent: #6F71B4; /* A50 */
+}
+
+[data-color-scheme=dark] {
+    --base-color-bg: #3C2C35; /* 20 */
+    --base-color-bg-desktop: #53424B; /* 30 */
+    --base-color-fg: #F5DCE8; /* 90 */
+
+    --base-color-fg-accent: #C1C1FF; /* A80 */
+    --base-color-bg-accent: #A4A5EC; /* A70 */
+}
